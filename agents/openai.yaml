@@ -1,0 +1,3 @@
+interface:
+  display_name: "Blender 二次元眼部建模与分件"
+  short_description: "在灰白模中建立可编辑的眼球、睑睫与眼眸，整理绑定并检查闭眼漏白"
